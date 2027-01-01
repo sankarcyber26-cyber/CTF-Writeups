@@ -81,7 +81,7 @@ academy{p4ck37_5h4rk_1c872e64}
 
 ## Key Learning
 
-- Understanding packet capture files (PCAP).
+- Understanding packet capture files (PCAP)
 - Learning basic network forensics.
 - Understanding how packet captures store network traffic.
 - Extracting readable information using `strings`.
